@@ -7,19 +7,19 @@ Presents issues and pull requests in column view, each column representing a `St
 ## Labels
 
 ### Status labels
-`Status` labels represent the current state of an issue in regard to the issue tracker pipeline. In general,  issues first appear in the `Inbox` state, are accepted into the `Backlog` or `Next` state, go to the `Review` state and are finally resolved in the `Done` state.
+`Status` labels represent the current state of an issue in the issue tracker's pipeline. Issues first appear in the `Inbox` state, are accepted into the `Backlog` or `Next` state, go to the `Review` state and are finally resolved in the `Done` state.
 
 ### Inbox status label
-Newly created issues that are waiting to be introduced into the issue tracker pipeline at the appropriate state. 
+Newly created issues or pull requests that are waiting to be introduced in the issue tracker pipeline at a given state. These items will be reviewed by the maintainers and considered for the `Backlog` or the `Next` state if they are to be included in the next release cycle. Maintainers can also reject the items.
 
 ### Backlog status label
-Issues that have been accepted but are not currently included for the next release cycle. Contributors are welcome to address the issues, but issues in the `Next` state are of higher priority.
+Issues or pull requests that have been accepted in the pipeline but are not currently included for the next release cycle. Contributors are welcome to address these issues, but issues in the `Next` state are of higher priority.
 
 ### Next status label
-Issues selected to be addressed and resolved within the next release cycle.
+Issues or pull requests that have been selected to be addressed and resolved within the next release cycle.
 
 ### In Progress status label
-Issues that are currently being addressed.
+Issues or pull requests that are currently being addressed. Resolved issues spawn PRs in the `Review` state.
 
 ### Review status label
 Issues that have been addressed and are awaiting review.
