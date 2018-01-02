@@ -4,25 +4,37 @@ Tools can be used to facilitate visualization and manipulation of the issue trac
 ### Waffle.io
 Presents issues and pull requests in column view, each column representing a `Status` label. 
 
+## Status label automation
+
+TODO:
+State what waffle does automatically: https://intercom.help/waffleio/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking
+
+## Mantainers vs Contributors
+
+TODO
+collaborator = mantainer = has write access
+contributor = does not have write access
+
 ## Labels
 
 ### Status labels
-`Status` labels represent the current state of an issue in the issue tracker's pipeline. Issues first appear in the `Inbox` state, are accepted into the `Backlog` or `Next` state, go to the `Review` state and are finally resolved in the `Done` state.
+`Status` labels represent the current state of an issue or pull request in the issue tracker's pipeline. Items traverse the pipeline from an entry point such as `Inbox`, all the way to `Done`, where they make it into a release.
 
-### Inbox status label
-Newly created issues or pull requests that are waiting to be introduced in the issue tracker pipeline at a given state. These items will be reviewed by the maintainers and considered for the `Backlog` or the `Next` state if they are to be included in the next release cycle. Maintainers can also reject the items.
+### Inbox (status label)
+New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are not valid or acceptable.
+NOTE: Pull requests created by maintainers are created with the `Review` state directly.
 
-### Backlog status label
-Issues or pull requests that have been accepted in the pipeline but are not currently included for the next release cycle. Contributors are welcome to address these issues, but issues in the `Next` state are of higher priority.
+### Backlog (status label)
+Issues or pull requests that have been accepted by maintainers to be part of the pipeline but are not included in the next release cycle.
 
-### Next status label
-Issues or pull requests that have been selected to be addressed and resolved within the next release cycle.
+### Next (status label)
+Issues or pull requests that have been selected by maintainers to be addressed and resolved within the next release cycle.
 
-### In Progress status label
-Issues or pull requests that are currently being addressed. Resolved issues spawn PRs in the `Review` state.
+### In Progress (status label)
+Issues or pull requests that are currently being addressed by mantainers.
 
-### Review status label
-Issues that have been addressed and are awaiting review.
+### Review (status label)
+Issues that have been addressed and are awaiting review, or pull requests created by mantainers.
 
-### Done status label
-Issues that have been resolved and reviewed and will be included in the next release notes.
+### Done (status label)
+Issues or pull requests that have been resolved and reviewed and will be included in the next release.
