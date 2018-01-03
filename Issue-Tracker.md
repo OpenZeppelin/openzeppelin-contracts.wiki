@@ -1,43 +1,41 @@
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
 * **Status** labels: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
-* **Type** labels: `Bug`, `Enhancement`, `Feature`
-* **General** labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Discussion`, `Need more details`, `Changes requested`, `Chore`
+* **Type** labels: `Bug`, `Enhancement`, `Feature`, `Chore`
+* **General** labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Discussion`, `Need more details`, `Changes requested`
 
-### Labels
-
-#### Status labels
+### Status labels
 `Status` labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as `Inbox`, all the way to `Done`, where they make it into the next release.
 
-##### Inbox (status label)
+#### Inbox (status label)
 New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
 NOTE: Pull requests created by maintainers are created with the `Review` state instead.
 
-##### Backlog (status label)
+#### Backlog (status label)
 Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
 
-##### Next (status label)
+#### Next (status label)
 Issues or pull requests that have been selected by maintainers to be addressed and resolved within the next release cycle.
 
-##### In progress (status label)
+#### In progress (status label)
 Issues or pull requests that are currently being addressed by maintainers.
 
-##### Review (status label)
+#### Review (status label)
 Issues that have been addressed and are awaiting review, or pull requests that have been created by maintainers.
 
-##### Done (status label)
+#### Done (status label)
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
 
-#### Issue Tracker Examples
+### Issue Tracker Examples
 
-##### Issue created by a contributor, resolved by a maintainer
+#### Issue created by a contributor, resolved by a maintainer
 1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
 2. A maintainer sees the issue and moves it to `Next`.
 3. The maintainer creates the branch "xxx-#42" and pushes it to the remote, which causes issue #42 to move to `In Progress`.
 4. The maintainer finishes the work and creates a pull request, which gets merged with the issue and is moved to `Review`.
 5. Another maintainer reviews the pull request and merges it. The issue is now `Done`.
 
-##### Issue created by a contributor, resolved by another contributor.
+#### Issue created by a contributor, resolved by another contributor.
 1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
 2. A maintainer sees the issue and moves it to `Backlog`, but also marks the issue as `Good first issue`.
 3. Another contributor also sees the issue and decides to fix it by creating a pull request #72, which contains "fixes #42" in it's description.
