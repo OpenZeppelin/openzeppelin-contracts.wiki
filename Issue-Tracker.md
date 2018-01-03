@@ -1,4 +1,3 @@
-# Issue Tracker
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
 * Status labels: `Inbox`, `Backlog`, `Next`, `In Progress`, `Review`, `Done`
@@ -25,23 +24,27 @@ contributor = does not have write access
 ## Labels
 
 ### Status labels
-`Status` labels represent the current state of an issue or pull request in the issue tracker's pipeline. Items traverse the pipeline from an entry point such as `Inbox`, all the way to `Done`, where they make it into a release.
+`Status` labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as `Inbox`, all the way to `Done`, where they make it into the next release.
 
-### Inbox (status label)
-New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are not valid or acceptable.
-NOTE: Pull requests created by maintainers are created with the `Review` state directly.
+#### Inbox (status label)
+New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
+NOTE: Pull requests created by maintainers are created with the `Review` state instead.
 
-### Backlog (status label)
-Issues or pull requests that have been accepted by maintainers to be part of the pipeline but are not included in the next release cycle.
+#### Backlog (status label)
+Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
 
-### Next (status label)
+#### Next (status label)
 Issues or pull requests that have been selected by maintainers to be addressed and resolved within the next release cycle.
 
-### In Progress (status label)
-Issues or pull requests that are currently being addressed by mantainers.
+#### In Progress (status label)
+Issues or pull requests that are currently being addressed by maintainers.
 
-### Review (status label)
-Issues that have been addressed and are awaiting review, or pull requests created by mantainers.
+#### Review (status label)
+Issues that have been addressed and are awaiting review, or pull requests that have been created by maintainers.
 
-### Done (status label)
+#### Done (status label)
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
+
+### Status label flow examples
+
+* 
