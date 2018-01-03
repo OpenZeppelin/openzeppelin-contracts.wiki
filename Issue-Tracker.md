@@ -6,10 +6,13 @@ This repository uses Github to track all issues, pull requests and development i
 * **Type** labels: `Bug`, `Enhancement`, `Feature`, `Chore`
 * **General** labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Discussion`, `Need more details`, `Changes requested`
 
+***
+
 ### Status labels
 `Status` labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as `Inbox`, all the way to `Done`, where they make it into the next release.
 
 #### Inbox (status label)
+
 New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
 NOTE: Pull requests created by maintainers are created with the `Review` state instead.
 
@@ -27,6 +30,8 @@ Issues that have been addressed and are awaiting review, or pull requests that h
 
 #### Done (status label)
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
+
+***
 
 ### Issue Tracker Examples
 
@@ -46,10 +51,14 @@ Issues or pull requests that have been resolved and reviewed and will be include
 6. The maintainer is ready to review the pull request and moves it to `Review`.
 7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 move to `Done`.
 
+***
+
 ### Glossary
 
 * Maintainer: people who have write access to the repository.
 * Contributor: people who don't have write access to the repository.
+
+***
 
 ### Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
