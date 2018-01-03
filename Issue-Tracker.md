@@ -1,9 +1,9 @@
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
-* Status labels: `Inbox`, `Backlog`, `Next`, `In Progress`, `Review`, `Done`
-* Type labels: TODO
+* Status labels: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
+* Type labels: `Bug`, `Enhancement`, `Feature`
 * Topic labels: TODO
-* Difficulty labels: TODO
+* Misc labels: `Help wanted`, `Wontfix`, `Good first issue`
 
 ## Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
@@ -36,7 +36,7 @@ Issues or pull requests that have been accepted by maintainers to be part of a f
 #### Next (status label)
 Issues or pull requests that have been selected by maintainers to be addressed and resolved within the next release cycle.
 
-#### In Progress (status label)
+#### In progress (status label)
 Issues or pull requests that are currently being addressed by maintainers.
 
 #### Review (status label)
@@ -56,7 +56,7 @@ Issues or pull requests that have been resolved and reviewed and will be include
 
 #### Issue created by a contributor, resolved by another contributor.
 1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
-2. A maintainer sees the issue and moves it to `Backlog`, but also marks the issue as `Easy`.
+2. A maintainer sees the issue and moves it to `Backlog`, but also marks the issue as `Good first issue`.
 3. Another contributor also sees the issue and decides to fix it by creating a pull request #72, which contains "fixes #42" in it's description.
 4. Issue #42 gets merged with #72, both in `Inbox`.
 5. A maintainer sees what has happened and decides to include this in `Next`.
