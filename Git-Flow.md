@@ -1,5 +1,3 @@
-# RELEASE TRAIN
-
 ## Development
 - Every development branch must part from `development`
 - Every development branch must be named as `feature/…`,  `bug/…`, `refactor/…`, etc
