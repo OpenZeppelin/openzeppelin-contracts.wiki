@@ -89,13 +89,13 @@ A pull request which, after being presented and iterated with additional changes
 6. The maintainer is ready to review the pull request and moves it to **`review`**.
 7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 move to **`done`**.
 
-## Glossary
-
-* ***Maintainer***: people who have write access to the repository.
-* ***Contributor***: people who don't have write access to the repository.
-
 ## Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
 
 #### Waffle.io 
 Presents issues and pull requests in column view, each column representing a `Status` label. Facilitates "moving" issues between the ***"Status"*** labels. Also automates moving, merging etc y specific situations by things like including a reference to the issue no. in the name of the branch. See more: [waffle.io: automation](https://intercom.help/waffleio/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking).
+
+## Glossary
+
+* ***Maintainer***: someone who has write access to the repository.
+* ***Contributor***: someone who doesn't have write access to the repository.
