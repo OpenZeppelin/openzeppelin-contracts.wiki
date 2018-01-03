@@ -34,48 +34,48 @@ Issues or pull requests that have been resolved and reviewed and will be include
 ***
 
 ### *"Type"* labels
-TODO
+These labels provide additional information about the nature of the issue and indicate the scope in which the relevant changes are to be made.
 
 #### `Bug`
-TODO
+An unexpected/unwanted behavior in the current implementation.
 
 #### `Enhancement`
-TODO
+A tidy/up or refactor on the current implementation that does not add new functionality but improves current functionality.
 
 #### `Feature`
-TODO
+A new feature or feature request that is currently not implemented.
 
 #### `Chore`
-TODO
+A maintenance task that doesn't directly relate to the code in the repository, but everything that surrounds it.
 
 ***
 
 ### *"General"* labels
-TODO
+These labels provide yet another layer of information that provide context to a particular issue or pull request and do not attain to a particular group or category but rather traverse all issues horizontally.
 
 #### `Help wanted`
-TODO
+An issue or pull request that isn't scoped in the current release cycle because of time restraints, but which is ready to be fixed, reviewed, etc. 
 
 #### `Wontfix`
-TODO
+An issue or pull request that is closed as invalid, or has been rejected for a particular reason.
 
 #### `Good first issue`
-TODO
+An issue or pull request that is a great opportunity for someone wanting to learn or become familiar with the code in the repository.
 
 #### `Research`
-TODO
+An issue that is on hold or not ready for development because further research is needed in order to define a resolution path.
 
 #### `Discussion`
-TODO
+An issue that is on hold or not ready for development because a discussion and/or decision making is necessary in order to define a resolution path.
 
 #### `Need more details`
-TODO
+An issue that is on hold or not ready for development because additional details from the situation are needed.
 
 #### `Changes requested`
-TODO
+A pull request that has been reviewed but is yet not merged because further changes have been requested to the PR's author.
 
 #### `Pending review`
-TODO
+A pull request which, after being presented and iterated with additional changes, is again ready for review and merging.
 
 ***
 
