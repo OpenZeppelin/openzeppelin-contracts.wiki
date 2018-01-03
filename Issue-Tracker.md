@@ -1,3 +1,5 @@
+### Methodology
+
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
 * **Status** labels: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
