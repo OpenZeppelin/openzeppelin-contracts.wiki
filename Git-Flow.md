@@ -22,9 +22,6 @@
 - Finally the hotfix branch must be merged into `development`
 - Hotfix branches must be deleted once merged
 
-## Versioning
-Are we going to use minor and major versions strictly? 
-
 ## When/Who 
 - Every 4 weeks
 - OpenZeppelin core team members @frangio and @maraoz with a side backup
