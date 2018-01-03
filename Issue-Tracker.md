@@ -1,10 +1,17 @@
+# Issue Tracker
+This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
+
+* Status labels: `Inbox`, `Backlog`, `Next`, `In Progress`, `Review`, `Done`
+* Type labels: TODO
+* Topic labels: TODO
+* Difficulty labels: TODO
+
 ## Visualization Tools
-Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in github.com.
+Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
 
-### Waffle.io
-Presents issues and pull requests in column view, each column representing a `Status` label. 
+* Waffle.io: Presents issues and pull requests in column view, each column representing a `Status` label. 
 
-## Status label automation
+## Status labels automation with waffle
 
 TODO:
 State what waffle does automatically: https://intercom.help/waffleio/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking
