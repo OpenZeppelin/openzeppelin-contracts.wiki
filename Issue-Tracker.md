@@ -1,8 +1,8 @@
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
-* *Status labels*: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
-* Type labels: `Bug`, `Enhancement`, `Feature`
-* Other labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Discussion`, `Need more details`, `Changes requested`, `Chore`
+* **Status** labels: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
+* **Type** labels: `Bug`, `Enhancement`, `Feature`
+* **General** labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Discussion`, `Need more details`, `Changes requested`, `Chore`
 
 ## Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
