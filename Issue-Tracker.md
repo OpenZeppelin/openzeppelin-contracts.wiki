@@ -2,8 +2,7 @@ This repository uses Github to track all issues, pull requests and development i
 
 * Status labels: `Inbox`, `Backlog`, `Next`, `In progress`, `Review`, `Done`
 * Type labels: `Bug`, `Enhancement`, `Feature`
-* Topic labels: TODO
-* Misc labels: `Help wanted`, `Wontfix`, `Good first issue`
+* Misc labels: `Help wanted`, `Wontfix`, `Good first issue`, `Research`, `On hold`, `Design`, `Discussion`
 
 ## Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
