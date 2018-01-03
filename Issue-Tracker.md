@@ -65,15 +65,17 @@ TODO
 #### `Research`
 TODO
 
-#### ``
+#### `On hold`
 TODO
 
-#### ``
+#### `Discussion`
 TODO
 
-#### ``
+#### `Need more details`
 TODO
 
+#### `Changes requested`
+TODO
 
 ***
 
