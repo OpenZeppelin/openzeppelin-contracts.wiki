@@ -1,12 +1,12 @@
 ## Methodology
 
-This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
+This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. In short, label groups are used to convey additional meaning in the following **label categories**:
 
 * ***"Status"*** labels: **`inbox`**, **`backlog`**, **`next`**, **`in progress`**, **`review`**, **`done`**
 * ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**
 * ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`pending review`**
 
-## *"Status"* labels
+## *"Status"* label category
 These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
 
 #### `inbox`
@@ -29,7 +29,7 @@ Issues that have been addressed and are awaiting review, or pull requests that h
 #### `done`
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
 
-## *"Type"* labels
+## *"Type"* label category
 These labels provide additional information about the nature of the issue and indicate the scope in which the relevant changes are to be made.
 
 #### `bug`
@@ -44,7 +44,7 @@ A new feature or feature request that is currently not implemented.
 #### `chore`
 A maintenance task that doesn't directly relate to the code in the repository, but everything that surrounds it.
 
-## *"General"* labels
+## *"General"* label category
 These labels provide yet another layer of information that provide context to a particular issue or pull request and do not attain to a particular group or category but rather traverse all issues horizontally.
 
 #### `help wanted`
