@@ -13,22 +13,22 @@ This repository uses Github to track all issues, pull requests and development i
 
 #### `Inbox`
 
-New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
-NOTE: Pull requests created by maintainers are created with the `Review` state instead.
+New issues or pull requests can be created by anyone and are always created with the **`Inbox`** label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the **`Next`** state if they are to be addressed in the next release cycle, (b) to **`Backlog`** if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
+NOTE: Pull requests created by maintainers are created with the **`Review`** state instead.
 
-#### *"Backlog"*
+#### `Backlog`
 Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
 
-#### *"Next"*
+#### `Next`
 Issues or pull requests that have been selected by maintainers to be addressed and resolved within the next release cycle.
 
-#### *"In progress"*
+#### `In progress`
 Issues or pull requests that are currently being addressed by maintainers.
 
-#### *"Review"*
+#### `Review`
 Issues that have been addressed and are awaiting review, or pull requests that have been created by maintainers.
 
-#### *"Done"*
+#### `Done`
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
 
 ***
@@ -36,27 +36,27 @@ Issues or pull requests that have been resolved and reviewed and will be include
 ### Issue Tracker Examples
 
 #### Issue created by a contributor, resolved by a maintainer
-1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
-2. A maintainer sees the issue and moves it to `Next`.
-3. The maintainer creates the branch "xxx-#42" and pushes it to the remote, which causes issue #42 to move to `In Progress`.
-4. The maintainer finishes the work and creates a pull request, which gets merged with the issue and is moved to `Review`.
-5. Another maintainer reviews the pull request and merges it. The issue is now `Done`.
+1. A contributor creates issue #42, which automatically gets labelled with **`Inbox`**.
+2. A maintainer sees the issue and moves it to **`Next`**.
+3. The maintainer creates the branch "xxx-#42" and pushes it to the remote, which causes issue #42 to move to **`In Progress`**.
+4. The maintainer finishes the work and creates a pull request, which gets merged with the issue and is moved to **`Review`**.
+5. Another maintainer reviews the pull request and merges it. The issue is now **`Done`**.
 
 #### Issue created by a contributor, resolved by another contributor.
-1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
-2. A maintainer sees the issue and moves it to `Backlog`, but also marks the issue as `Good first issue`.
+1. A contributor creates issue #42, which automatically gets labelled with **`Inbox`**.
+2. A maintainer sees the issue and moves it to **`Backlog`**, but also marks the issue as **`Good first issue`**.
 3. Another contributor also sees the issue and decides to fix it by creating a pull request #72, which contains "fixes #42" in it's description.
-4. Issue #42 gets merged with #72, both in `Inbox`.
-5. A maintainer sees what has happened and decides to include this in `Next`.
-6. The maintainer is ready to review the pull request and moves it to `Review`.
-7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 move to `Done`.
+4. Issue #42 gets merged with #72, both in **`Inbox`**.
+5. A maintainer sees what has happened and decides to include this in **`Next`**.
+6. The maintainer is ready to review the pull request and moves it to **`Review`**.
+7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 move to **`Done`**.
 
 ***
 
 ### Glossary
 
-* Maintainer: people who have write access to the repository.
-* Contributor: people who don't have write access to the repository.
+* ***Maintainer***: people who have write access to the repository.
+* ***Contributor***: people who don't have write access to the repository.
 
 ***
 
