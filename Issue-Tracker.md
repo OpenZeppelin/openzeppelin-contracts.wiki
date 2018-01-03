@@ -1,4 +1,4 @@
-### Methodology
+## Methodology
 
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
@@ -8,7 +8,7 @@ This repository uses Github to track all issues, pull requests and development i
 
 ***
 
-### *"Status"* labels
+## *"Status"* labels
 These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`Inbox`**, all the way to **`Done`**, where they make it into the next release.
 
 #### `Inbox`
@@ -33,7 +33,7 @@ Issues or pull requests that have been resolved and reviewed and will be include
 
 ***
 
-### *"Type"* labels
+## *"Type"* labels
 These labels provide additional information about the nature of the issue and indicate the scope in which the relevant changes are to be made.
 
 #### `Bug`
@@ -50,7 +50,7 @@ A maintenance task that doesn't directly relate to the code in the repository, b
 
 ***
 
-### *"General"* labels
+## *"General"* labels
 These labels provide yet another layer of information that provide context to a particular issue or pull request and do not attain to a particular group or category but rather traverse all issues horizontally.
 
 #### `Help wanted`
@@ -79,7 +79,7 @@ A pull request which, after being presented and iterated with additional changes
 
 ***
 
-### Issue Tracker Examples
+## Issue Tracker Examples
 
 #### Issue created by a contributor, resolved by a maintainer
 1. A contributor creates issue #42, which automatically gets labelled with **`Inbox`**.
@@ -99,19 +99,19 @@ A pull request which, after being presented and iterated with additional changes
 
 ***
 
-### Glossary
+## Glossary
 
 * ***Maintainer***: people who have write access to the repository.
 * ***Contributor***: people who don't have write access to the repository.
 
 ***
 
-### Visualization Tools
+## Visualization Tools
 Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
 
 * Waffle.io: Presents issues and pull requests in column view, each column representing a `Status` label. 
 
-### Status labels automation with waffle
+## Status labels automation with waffle
 
 TODO:
 State what waffle does automatically: https://intercom.help/waffleio/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking
