@@ -9,7 +9,7 @@ This repository uses Github to track all issues, pull requests and development i
 ***
 
 ### *"Status"* labels
-***"Status"*** labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`Inbox`**, all the way to **`Done`**, where they make it into the next release.
+These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`Inbox`**, all the way to **`Done`**, where they make it into the next release.
 
 #### `Inbox`
 
