@@ -28,5 +28,5 @@
 Are we going to use minor and major versions strictly? 
 
 ## When/Who 
-- Every 2 weeks
-- Fran will do it with a side-backup
+- Every 4 weeks
+- OpenZeppelin core team members @frangio and @maraoz with a side backup
