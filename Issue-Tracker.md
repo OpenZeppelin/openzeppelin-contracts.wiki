@@ -4,7 +4,7 @@ This repository uses Github to track all issues, pull requests and development i
 
 * ***"Status"*** labels: **`Inbox`**, **`Backlog`**, **`Next`**, **`In progress`**, **`Review`**, **`Done`**
 * ***"Type"*** labels: **`Bug`**, **`Enhancement`**, **`Feature`**, **`Chore`**
-* ***"General"*** labels: **`Help wanted`**, **`Wontfix`**, **`Good first issue`**, **`Research`**, **`On hold`**, **`Discussion`**, **`Need more details`**, **`Changes requested`**
+* ***"General"*** labels: **`Help wanted`**, **`Wontfix`**, **`Good first issue`**, **`Research`**, **`Discussion`**, **`Need more details`**, **`Changes requested`**, **`Pending review`**
 
 ***
 
@@ -65,9 +65,6 @@ TODO
 #### `Research`
 TODO
 
-#### `On hold`
-TODO
-
 #### `Discussion`
 TODO
 
@@ -75,6 +72,9 @@ TODO
 TODO
 
 #### `Changes requested`
+TODO
+
+#### `Pending review`
 TODO
 
 ***
