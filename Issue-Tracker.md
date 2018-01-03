@@ -3,7 +3,7 @@
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. Basically, label groups are used to convey additional meaning:
 
 * ***"Status"*** labels: **`Inbox`**, **`Backlog`**, **`Next`**, **`In progress`**, **`Review`**, **`Done`**
-* ***"Type"*** labels: **`Bug`, **`Enhancement`**, **`Feature`**, **`Chore`**
+* ***"Type"*** labels: **`Bug`**, **`Enhancement`**, **`Feature`**, **`Chore`**
 * ***"General"*** labels: **`Help wanted`**, **`Wontfix`**, **`Good first issue`**, **`Research`**, **`On hold`**, **`Discussion`**, **`Need more details`**, **`Changes requested`**
 
 ***
@@ -30,6 +30,50 @@ Issues that have been addressed and are awaiting review, or pull requests that h
 
 #### `Done`
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
+
+***
+
+### *"Type"* labels
+TODO
+
+#### `Bug`
+TODO
+
+#### `Enhancement`
+TODO
+
+#### `Feature`
+TODO
+
+#### `Chore`
+TODO
+
+***
+
+### *"General"* labels
+TODO
+
+#### `Help wanted`
+TODO
+
+#### `Wontfix`
+TODO
+
+#### `Good first issue`
+TODO
+
+#### `Research`
+TODO
+
+#### ``
+TODO
+
+#### ``
+TODO
+
+#### ``
+TODO
+
 
 ***
 
