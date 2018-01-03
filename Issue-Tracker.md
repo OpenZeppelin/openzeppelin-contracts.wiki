@@ -45,6 +45,20 @@ Issues that have been addressed and are awaiting review, or pull requests that h
 #### Done (status label)
 Issues or pull requests that have been resolved and reviewed and will be included in the next release.
 
-### Status label flow examples
+### Issue Tracker Examples
 
-* 
+#### Issue created by a contributor, resolved by a maintainer
+1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
+2. A maintainer sees the issue and moves it to `Next`.
+3. The maintainer creates the branch "xxx-#42" and pushes it to the remote, which causes issue #42 to move to `In Progress`.
+4. The maintainer finishes the work and creates a pull request, which gets merged with the issue and is moved to `Review`.
+5. Another maintainer reviews the pull request and merges it. The issue is now `Done`.
+
+#### Issue created by a contributor, resolved by another contributor.
+1. A contributor creates issue #42, which automatically gets labelled with `Inbox`.
+2. A maintainer sees the issue and moves it to `Backlog`, but also marks the issue as `Easy`.
+3. Another contributor also sees the issue and decides to fix it by creating a pull request #72, which contains "fixes #42" in it's description.
+4. Issue #42 gets merged with #72, both in `Inbox`.
+5. A maintainer sees what has happened and decides to include this in `Next`.
+6. The maintainer is ready to review the pull request and moves it to `Review`.
+7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 move to `Done`.
