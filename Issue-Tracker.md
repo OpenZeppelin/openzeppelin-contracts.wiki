@@ -16,7 +16,7 @@ This repository uses Github to track all issues, pull requests and development i
 New issues or pull requests can be created by anyone and are always created with the `Inbox` label, no matter if they were created by maintainers or by contributors. Maintainers are expected to review all issues in this state and move them either to (a) the `Next` state if they are to be addressed in the next release cycle, (b) to `Backlog` if they are to be addressed in a future release cycle, or (c) immediately close them if they are invalid.
 NOTE: Pull requests created by maintainers are created with the `Review` state instead.
 
-#### *"Backlog""*
+#### *"Backlog"*
 Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
 
 #### *"Next"*
