@@ -4,7 +4,7 @@ This repository uses Github to track all issues, pull requests and development i
 
 * ***"Status"*** labels: **`inbox`**, **`backlog`**, **`next`**, **`in progress`**, **`review`**, **`done`**
 * ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**
-* ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`pending review`**
+* ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
 
 ## *"Status"* label category
 These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
@@ -68,7 +68,7 @@ An issue that is on hold or not ready for development because additional details
 #### `changes requested`
 A pull request that has been reviewed but is yet not merged because further changes have been requested to the PR's author.
 
-#### `pending review`
+#### `further review requested`
 A pull request which, after being presented and iterated with additional changes, is again ready for review and merging.
 
 ## Issue Tracker Examples
