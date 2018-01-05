@@ -91,8 +91,8 @@ Despite waffle columns being associated with ***"Status"*** labels, there is no 
 
 ## Ticket resolution policies
 * If an issue presents an idea, the idea is discussed and a conclusion is reached, then the issue can be closed. If the conclusion involves an implementation, a new issue can be created with the corresponding specifications.
-* If a discussion becomes inactive, the participants should be pinged. If 3 months have passed from the last ping, the issue can be closed.
-* If a discussion doesn't seem to produce consensus, it can be closed after 3 months of inactivity.
+* If a discussion becomes inactive, the participants should be pinged. If 1 month has passed from the last ping, the issue can be closed.
+* If a discussion doesn't seem to produce consensus, it can be closed after 1 month of inactivity.
 
 ## Glossary
 
