@@ -7,7 +7,7 @@ This repository uses Github to track all issues, pull requests and development i
 * ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
 
 ## *"Status"* label category
-These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where items traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
+These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where tickets traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
 
 #### `backlog`
 Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
@@ -82,15 +82,15 @@ A pull request which, after being presented and iterated with additional changes
 7. The maintainer accepts the pull request, merges, and both the issue #42 and the pull request #72 are closed.
 
 ## Visualization Tools
-Tools can be used to facilitate visualization and manipulation of the issue tracker's items in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
+Tools can be used to facilitate visualization and manipulation of the issue tracker's tickets in different ways. However, none of these tools are a requirement and merely add to the issue tracker's GUI. Anything that can be done with the tools can be done without them, directly in Github.
 
 #### Waffle.io 
 Presents issues and pull requests in column view, each column representing a `Status` label. Facilitates "moving" issues between the ***"Status"*** labels. Also automates moving, merging etc y specific situations by things like including a reference to the issue no. in the name of the branch. See more: [waffle.io: automation](https://intercom.help/waffleio/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking).
 
-Despite waffle columns being associated with ***"Status"*** labels, there is no `inbox` or `done` labels. The former is represented by items not being assigned any ***"Status"*** label and the latter to items that are closed.
+Despite waffle columns being associated with ***"Status"*** labels, there is no `inbox` or `done` labels. The former is represented by tickets not being assigned any ***"Status"*** label and the latter to tickets that are closed.
 
 ## Glossary
 
 * ***Maintainer***: someone who has write access to the repository.
 * ***Contributor***: someone who doesn't have write access to the repository.
-* ***Item***: an issue or a pull request.
+* ***Ticket***: an issue or a pull request.
