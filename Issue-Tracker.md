@@ -89,6 +89,11 @@ Presents issues and pull requests in column view, each column representing a `St
 
 Despite waffle columns being associated with ***"Status"*** labels, there is no `inbox` or `done` labels. The former is represented by tickets not being assigned any ***"Status"*** label and the latter to tickets that are closed.
 
+## Ticket resolution policies
+* If an issue presents an idea, the idea is discussed and a conclusion is reached, then the issue can be closed. If the conclusion involves an implementation, a new issue can be created with the corresponding specifications.
+* If a discussion becomes inactive, the participants should be pinged. If 3 months have passed from the last ping, the issue can be closed.
+* If a discussion doesn't seem to produce consensus, it can be closed after 3 months of inactivity.
+
 ## Glossary
 
 * ***Maintainer***: someone who has write access to the repository.
