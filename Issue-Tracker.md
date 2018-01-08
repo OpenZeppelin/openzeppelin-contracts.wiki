@@ -3,7 +3,7 @@
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. In short, label groups are used to convey additional meaning in the following **label categories**:
 
 * ***"Status"*** labels: **`backlog`**, **`next`**, **`in progress`**, **`review`**
-* ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**
+* ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**, **`question`**
 * ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
 
 ## *"Status"* label category
@@ -28,13 +28,16 @@ These labels provide additional information about the nature of the issue and in
 An unexpected/unwanted behavior in the current implementation.
 
 #### `enhancement`
-A tidy/up or refactor on the current implementation that does not add new functionality but improves current functionality.
+A tidy-up or refactor on the current implementation that does not add new functionality but improves current functionality.
 
 #### `feature`
 A new feature or feature request that is currently not implemented.
 
 #### `chore`
 A maintenance task that doesn't directly relate to the code in the repository, but everything that surrounds it.
+
+#### `question`
+A question about using OpenZeppelin.
 
 ## *"General"* label category
 These labels provide yet another layer of information that provide context to a particular issue or pull request and do not attain to a particular group or category but rather traverse all issues horizontally.
