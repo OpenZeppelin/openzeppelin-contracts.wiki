@@ -4,7 +4,7 @@ This repository uses Github to track all issues, pull requests and development i
 
 * ***"Status"*** labels: **`backlog`**, **`next`**, **`in progress`**, **`review`**
 * ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**, **`question`**
-* ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
+* ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`invalid`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
 
 ## *"Status"* label category
 These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where tickets traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
@@ -46,7 +46,10 @@ These labels provide yet another layer of information that provide context to a 
 An issue or pull request that isn't scoped in the current release cycle because of time restraints, but which is ready to be fixed, reviewed, etc. 
 
 #### `wontfix`
-An issue or pull request that is closed as invalid, or has been rejected for a particular reason.
+An issue or pull request that has been deemed out of scope, or has been rejected for a particular reason.
+
+#### `invalid`
+An issue or pull request that is closed as invalid.
 
 #### `good first issue`
 An issue or pull request that is a great opportunity for someone wanting to learn or become familiar with the code in the repository.
