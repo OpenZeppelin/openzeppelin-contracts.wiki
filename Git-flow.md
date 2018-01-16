@@ -1,4 +1,3 @@
-# Git flow
 Git flow is _"A collection of Git extensions to provide high-level repository operations for Vincent Driessen's branching model"_. It provides a very effective model of branching that is useful in open source, iterative software design.
 
 See [nvie/gitflow](https://github.com/nvie/gitflow) for more info and installation instructions.
