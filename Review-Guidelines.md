@@ -1,4 +1,4 @@
-# Rules
+## Rules
 
 - At least one reviewer from the OZ’s maintainers team must be assigned. If the issue under review is too complex or important, more than one reviewer could be assigned.
 - The reviewer will be assigned by the OZ’s maintainers team. A maintainer can be self-assigned as a reviewer voluntarily or they can be agreed during the closeathon meetings.
@@ -8,7 +8,7 @@
 - The reviewer must ask another maintainer to merge the PR once approved.
 
 
-# How to use Github reviews 
+## How to use Github reviews 
 
 **Approve**: Reviewers must submit a review as approved if and only if those changes can be merged into the base branch. 
 
