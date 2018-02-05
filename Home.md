@@ -3,7 +3,7 @@
 ## Contents
 
 ### [Contribution guidelines](https://github.com/OpenZeppelin/zeppelin-solidity/wiki/Contribution-guidelines)
-Specification on how to contribute in this repository.
+Specification on how to contribute to this repository.
 
 ### [Git flow](https://github.com/OpenZeppelin/zeppelin-solidity/wiki/Git-Flow)
 Specification on how branches and pull requests are used in this repository.
