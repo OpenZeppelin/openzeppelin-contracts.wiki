@@ -12,7 +12,7 @@ Specification on how branches and pull requests are used in this repository.
 Specification on agile development and issue tracking used in this repository.
 
 ### [Review guidelines](https://github.com/OpenZeppelin/zeppelin-solidity/wiki/Review-Guidelines)
-Specification on how to review contributions to this repository.
+Specification on how to review contributions of this repository.
 
 ---
 
