@@ -6,7 +6,7 @@
 - The reviewer must take care of how the PR evolves till it gets merged or closed. This means, giving feedback on requested changes and recommendations, and being available to help the developer if needed. 
 - The reviewer must ensure that the labels actually reflect the real status of the PR to provide visibility.
 - The reviewer must ask another maintainer to merge the PR once approved.
-
+- If the PR updates the solidity version, it should not be released until a month has passed since that solidity version was released.
 
 ## How to use Github reviews 
 
