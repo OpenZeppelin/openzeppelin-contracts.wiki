@@ -2,15 +2,12 @@
 
 This repository uses Github to track all issues, pull requests and development in general. It also conforms to a few higher level conventions which are specified below. In short, label groups are used to convey additional meaning in the following **label categories**:
 
-* ***"Status"*** labels: **`backlog`**, **`on-hold`**, **`next`**, **`in progress`**, **`review`**
+* ***"Status"*** labels: **`on-hold`**, **`next`**, **`in progress`**, **`review`**
 * ***"Type"*** labels: **`bug`**, **`enhancement`**, **`feature`**, **`chore`**, **`question`**
 * ***"General"*** labels: **`help wanted`**, **`wontfix`**, **`invalid`**, **`good first issue`**, **`research`**, **`discussion`**, **`need more details`**, **`changes requested`**, **`further review requested`**
 
 ## *"Status"* label category
 These labels represent the current state of an issue or pull request in the issue tracker's release cycle pipeline. This is similar to an agile board, where tickets traverse the pipeline from left to right, from an entry point such as **`inbox`**, all the way to **`done`**, where they make it into the next release.
-
-#### `backlog`
-Issues or pull requests that have been accepted by maintainers to be part of a future release cycle.
 
 #### `on-hold`
 Issues or pull requests that are waiting for something external to our project to move on. Details about what is needed must be commented on the thread.
